@@ -1,0 +1,392 @@
+﻿Order ID,Order Date,Customer,Segment,Sub-Category,Product,Sales,Profit Margin ,Profit Status,Delivery Days,Sales Category
+CA-2016-145317,18-03-2016,SeanMiller,Home Office,Machines,Cisco TelePresence System EX90 Videoconferencing Unit,22638.48,-8,Low Profit,5,High
+CA-2018-118689,02-10-2018,TamaraChand,Corporate,Copiers,Canon imageCLASS 2200 Advanced Copier,17499.95,48,High Profit,7,High
+US-2018-107440,16-04-2018,BillShonely,Corporate,Machines,"3D Systems Cube Printer, 2nd Generation, Magenta",9099.93,26,High Profit,4,High
+CA-2018-158841,02-02-2018,SanjitEngle,Consumer,Machines,"HP Designjet T520 Inkjet Large Format Printer - 24"" Color",8749.95,32,High Profit,2,High
+CA-2016-139892,08-09-2016,BeckyMartin,Consumer,Machines,Lexmark MX611dhe Monochrome Laser Printer,8159.952,-16.66666667,Low Profit,4,High
+US-2019-168116,04-11-2019,GrantThornton,Corporate,Machines,Cubify CubeX 3D Printer Triple Head Print,7999.98,-48,Low Profit,0,High
+US-2018-140158,04-10-2018,DanielRaglin,Home Office,Copiers,Hewlett Packard LaserJet 3310 Copier,5399.91,48,High Profit,4,High
+US-2017-128587,24-12-2017,HarryMarie,Corporate,Copiers,Canon PC1060 Personal Laser Copier,4899.93,47,High Profit,6,High
+US-2018-143819,01-03-2018,KarenDaniels,Consumer,Machines,Ativa V4110MDD Micro-Cut Shredder,4899.93,49,High Profit,4,High
+CA-2019-149881,01-04-2019,NickCrebassa,Corporate,Machines,Cubify CubeX 3D Printer Double Head Print,4799.984,7.5,High Profit,2,High
+CA-2017-114811,08-11-2017,KeithDawkins,Corporate,Machines,Zebra ZM400 Thermal Label Printer,4643.8,48,High Profit,0,High
+CA-2016-144624,19-11-2016,JohnMurray,Consumer,Phones,Apple iPhone 5,4548.81,27,High Profit,4,High
+CA-2018-100300,24-06-2018,MaxJones,Consumer,Machines,Okidata MB760 Printer,4476.8,11.25,High Profit,2,High
+CA-2019-129021,23-08-2019,PatrickO'Brill,Consumer,Phones,Samsung Galaxy Mega 6.3,4367.896,7.5,High Profit,3,High
+CA-2016-163223,21-03-2016,KristenHastings,Corporate,Phones,Samsung Galaxy S4 Active,3499.93,26,High Profit,4,High
+CA-2019-133865,08-05-2019,PenelopeSewall,Home Office,Copiers,Canon Imageclass D680 Copier / Fax,3359.952,31.25,High Profit,4,High
+CA-2018-145625,11-09-2018,KellyCollister,Consumer,Accessories,Logitech P710e Mobile Speakerphone,3347.37,19,High Profit,6,High
+CA-2017-111829,19-03-2017,FredHopkins,Corporate,Copiers,Canon PC940 Copier,3149.93,47,High Profit,1,High
+CA-2018-133711,26-11-2018,MarkCousins,Corporate,Machines,Hewlett-Packard Deskjet 3050a All-in-One Color Inkjet Printer,3040,48,High Profit,3,High
+CA-2019-127432,22-01-2019,AlanDominguez,Home Office,Copiers,Canon Image Class D660 Copier,2999.95,46,High Profit,5,High
+CA-2017-149846,22-05-2017,SarahBrown,Consumer,Machines,Zebra GX420t Direct Thermal/Thermal Transfer Printer,2973.32,11.25,High Profit,4,High
+US-2017-160857,08-05-2017,NatalieWebber,Consumer,Copiers,Sharp AL-1530CS Digital Copier,2799.944,36.25,High Profit,7,High
+CA-2016-154627,29-10-2016,SueAnn Reed,Consumer,Phones,Apple iPhone 5S,2735.952,12.5,High Profit,2,High
+CA-2019-160885,02-12-2019,JulianaKrohn,Consumer,Phones,ClearOne CHATAttach 160 - speaker phone,2479.96,30,High Profit,4,High
+CA-2018-107202,21-05-2018,LindaCazamias,Corporate,Machines,Panasonic KX MB2061 Multifunction Printer,2396.4,7.5,High Profit,7,High
+CA-2017-124891,31-07-2017,RickHansen,Consumer,Accessories,Plantronics CS510 - Over-the-Head monaural Wireless Headset System,2309.65,33,High Profit,0,High
+US-2018-113677,13-11-2018,CorinnaMitchell,Home Office,Phones,Xiaomi Mi3,2279.96,26,High Profit,6,High
+CA-2019-143567,02-11-2019,ThomasBoland,Corporate,Accessories,Logitech diNovo Edge Keyboard,2249.91,23,High Profit,3,High
+CA-2019-119284,15-06-2019,ThomasSeio,Corporate,Phones,Samsung Galaxy S III - 16GB - pebble blue (T-Mobile),2239.936,10,High Profit,5,High
+CA-2017-147830,15-12-2017,NatalieFritzler,Consumer,Accessories,Plantronics Savi W720 Multi-Device Wireless Headset System,2025.36,30,High Profit,3,High
+CA-2019-121790,30-01-2019,LizPreis,Consumer,Phones,Samsung Galaxy S4,2003.168,12.5,High Profit,7,High
+CA-2016-163748,14-10-2016,HunterGlantz,Consumer,Copiers,Hewlett Packard 610 Color Digital Copier / Printer,1999.96,31.25,High Profit,4,High
+CA-2018-133725,23-05-2018,KenLonsdale,Consumer,Phones,Mitel MiVoice 5330e IP Phone,1979.928,7.5,High Profit,5,High
+CA-2019-123372,28-11-2019,DeirdreGreer,Corporate,Phones,Google Nexus 5,1979.89,25,High Profit,4,High
+CA-2019-137596,02-09-2019,BillEplett,Home Office,Accessories,Maxell iVDR EX 500GB Cartridge,1928.78,43,High Profit,5,High
+CA-2017-121797,30-01-2017,CharlesCrestani,Consumer,Machines,Bady BDG101FRU Card Printer,1919.976,11.25,High Profit,7,High
+US-2017-128090,16-08-2017,JohnMurray,Consumer,Phones,Samsung Galaxy S4 Mini,1879.96,11.25,High Profit,6,High
+CA-2017-125976,27-09-2017,JamieKunitz,Consumer,Phones,Cisco SPA301,1871.88,30,High Profit,5,High
+US-2016-135972,21-09-2016,JackGarza,Consumer,Copiers,Canon PC1080F Personal Copier,1799.97,39,High Profit,2,High
+CA-2017-130659,04-12-2017,MaribethSchnelling,Consumer,Phones,Wilson SignalBoost 841262 DB PRO Amplifier Kit,1799.75,30,High Profit,5,High
+CA-2017-135622,08-12-2017,TonjaTurnell,Home Office,Phones,Wilson Electronics DB Pro Signal Booster,1718.4,8.75,High Profit,3,High
+CA-2019-113418,01-10-2019,CorinnaMitchell,Home Office,Machines,Fellowes Powershred HS-440 4-Sheet High Security Shredder,1704.89,45,High Profit,2,High
+CA-2018-153598,03-12-2018,NeomaMurray,Consumer,Accessories,Logitech Z-906 Speaker sys - home theater - 5.1-CH,1649.95,40,High Profit,3,High
+CA-2019-118724,21-07-2019,AnthonyRawles,Corporate,Phones,Polycom SoundPoint IP 450 VoIP phone,1626.192,7.5,High Profit,4,High
+US-2017-127040,06-12-2017,SperosGoranitis,Consumer,Accessories,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),1619.91,6,Medium profit,4,High
+CA-2018-102162,11-09-2018,JillFjeld,Consumer,Copiers,Canon PC-428 Personal Copier,1599.92,47,High Profit,5,High
+CA-2018-114867,23-12-2018,FrankMerwin,Home Office,Phones,LG G2,1499.97,-25,Low Profit,5,High
+CA-2018-139997,01-07-2018,EugeneMoren,Home Office,Copiers,Hewlett Packard 310 Color Digital Copier,1499.95,30,High Profit,2,High
+CA-2019-121027,18-08-2019,HelenWasserman,Corporate,Accessories,Imation Bio 8GB USB Flash Drive Imation Corp,1496.16,15,High Profit,4,High
+CA-2019-143063,10-08-2019,IvanListon,Consumer,Phones,Aastra 57i VoIP phone,1454.49,26,High Profit,5,High
+CA-2018-168032,30-01-2018,DavidFlashing,Consumer,Phones,Nokia Lumia 1020,1439.968,10,High Profit,4,High
+CA-2019-145884,21-10-2019,SaraLuxemburg,Home Office,Phones,Polycom VVX 310 VoIP phone,1439.92,26,High Profit,0,High
+CA-2019-105669,17-09-2019,SanjitJacobs,Home Office,Phones,Polycom VoiceStation 500 Conference phone,1415.76,6.25,Medium profit,5,High
+CA-2019-143686,14-05-2019,PaulineJohnson,Consumer,Accessories,Razer Tiamat Over Ear 7.1 Surround Sound PC Gaming Headset,1399.93,43,High Profit,0,High
+CA-2016-110408,18-10-2016,AlanSchoenberger,Corporate,Phones,Avaya IP Phone 1140E VoIP phone,1394.95,26,High Profit,2,High
+CA-2017-124450,27-04-2017,GregTran,Consumer,Machines,Cisco SPA525G2 5-Line IP Phone,1379.92,47,High Profit,6,High
+CA-2018-105256,20-05-2018,JoeKamberova,Consumer,Phones,Cisco Unified IP Phone 7945G VoIP phone,1363.96,6.25,Medium profit,0,High
+CA-2018-144764,02-09-2018,RobLucas,Consumer,Machines,Okidata C610n Printer,1362.9,-1.428571429,Low Profit,6,High
+CA-2019-147760,04-11-2019,KellyLampkin,Corporate,Phones,Motorola Moto X,1359.96,8.75,High Profit,1,High
+CA-2016-125997,20-09-2016,MitchWebber,Consumer,Phones,Panasonic KX-TG9541B DECT 6.0 Digital 2-Line Expandable Cordless Phone With Digital Answering System,1349.91,49,High Profit,3,High
+CA-2018-165848,04-06-2018,EdwardNazzal,Consumer,Machines,Panasonic KX MC6040 Color Laser Multifunction Printer,1349.85,27,High Profit,0,High
+CA-2016-128146,21-06-2016,DaveBrooks,Consumer,Phones,Wireless Extenders zBoost YX545 SOHO Signal Booster,1322.93,27,High Profit,4,High
+US-2016-115196,09-09-2016,DanielLacy,Consumer,Machines,"3D Systems Cube Printer, 2nd Generation, White",1299.99,-44,Low Profit,4,High
+CA-2017-164882,31-10-2017,SandraGlassco,Consumer,Phones,Polycom SoundStation2 EX Conference phone,1295.84,11.25,High Profit,0,High
+US-2018-150140,06-04-2018,ValerieMitchum,Home Office,Phones,Nortel Meridian M5316 Digital phone,1294.75,26,High Profit,4,High
+US-2016-131275,18-03-2016,SampleCompany A,Home Office,Machines,Swingline SM12-08 MicroCut Jam Free Shredder,1279.968,32.5,High Profit,6,High
+CA-2017-111780,25-12-2017,RalphArnett,Consumer,Copiers,Brother DCP1000 Digital 3 in 1 Multifunction Machine,1199.96,18.75,High Profit,5,High
+US-2019-166688,20-05-2019,RickDuston,Consumer,Phones,Motorola L703CM,1123.128,6.25,Medium profit,6,High
+CA-2019-130036,27-08-2019,BenPeterman,Corporate,Accessories,Logitech Wireless Headset h800,1119.888,18.75,High Profit,0,High
+US-2017-161991,26-09-2017,StevenCartwright,Consumer,Phones,Bose SoundLink Bluetooth Speaker,1114.4,33.75,High Profit,2,High
+CA-2019-150420,03-06-2019,GiuliettaDortch,Corporate,Accessories,Plantronics Audio 995 Wireless Stereo Headset,1099.5,33,High Profit,5,High
+CA-2018-117590,08-12-2018,GeneHale,Corporate,Phones,GE 30524EE4,1097.544,11.25,High Profit,2,High
+CA-2016-154599,12-04-2016,KeanNguyen,Corporate,Phones,Pyle PMP37LED,1075.088,8.75,Medium profit,5,High
+CA-2019-162789,22-09-2019,LoganCurrie,Consumer,Accessories,WD My Passport Ultra 2TB Portable External Hard Drive,1071,16,High Profit,2,High
+CA-2016-164315,02-04-2016,RobDowd,Consumer,Phones,Motorola Droid Maxx,1049.93,28,High Profit,6,High
+CA-2019-123085,03-03-2019,EdJacobs,Consumer,Accessories,Imation Bio 2GB USB Flash Drive Imation Corp,1049.44,42,High Profit,5,High
+CA-2017-145758,30-10-2017,BarryFranzösisch,Corporate,Machines,Star Micronics TSP100 TSP143LAN Receipt Printer,1035.8,26,High Profit,0,High
+CA-2018-105816,11-12-2018,JanetMolinari,Corporate,Phones,AT&T CL83451 4-Handset Telephone,1029.95,29,High Profit,6,High
+US-2016-119137,23-07-2016,ArthurGainer,Consumer,Accessories,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,1023.936,17.5,High Profit,4,High
+CA-2018-147375,12-06-2018,PhilisseOvercash,Home Office,Machines,"Canon Color ImageCLASS MF8580Cdw Wireless Laser All-In-One Printer, Copier, Scanner",1007.979,4.285714286,Medium profit,2,High
+CA-2016-121629,28-11-2016,BrianThompson,Consumer,Machines,StarTech.com 10/100 VDSL2 Ethernet Extender Kit,998.85,-20,Low Profit,4,High
+CA-2018-168753,29-05-2018,RobLucas,Consumer,Phones,Panasonic KX-TG9471B,979.95,28,High Profit,3,High
+CA-2019-100097,26-11-2019,MichaelNguyen,Consumer,Phones,Plantronics Calisto P620-M USB Wireless Speakerphone System,979.95,27,High Profit,3,High
+CA-2016-102673,01-11-2016,KenHeidel,Corporate,Phones,Cisco IP Phone 7961G VoIP phone - Dark gray,978.84,11.25,High Profit,4,High
+CA-2017-110548,04-05-2017,AnnaHäberlin,Corporate,Phones,ShoreTel ShorePhone IP 230 VoIP phone,946.344,12.5,High Profit,4,High
+CA-2018-114104,20-11-2018,NoraPaige,Consumer,Phones,Avaya 5420 Digital phone,944.93,25,High Profit,4,High
+CA-2016-115812,09-06-2016,BrosinaHoffman,Consumer,Phones,Konftel 250 Conference phone - Charcoal black,911.424,7.5,Medium profit,5,High
+CA-2017-109638,15-12-2017,JosephHolt,Consumer,Accessories,Logitech G700s Rechargeable Gaming Mouse,899.91,42,High Profit,7,High
+CA-2017-103933,25-09-2017,DanReichenbach,Corporate,Accessories,Razer Kraken 7.1 Surround Sound Over Ear USB Gaming Headset,899.91,44,High Profit,2,High
+CA-2019-130302,14-09-2019,CraigYedwab,Corporate,Accessories,Logitech Wireless Gaming Headset G930,895.944,21.25,High Profit,5,High
+CA-2019-117212,26-02-2019,BradleyTalbott,Home Office,Phones,Toshiba IPT2010-SD IP Telephone,889.536,7.5,Medium profit,2,High
+CA-2018-127761,10-11-2018,ScottWilliamson,Consumer,Phones,BlackBerry Q10,881.93,25,High Profit,4,High
+US-2016-165659,01-06-2016,LizThompson,Consumer,Phones,Adtran 1202752G1,881.93,26,High Profit,5,High
+CA-2019-161956,27-08-2019,DanReichenbach,Corporate,Copiers,Sharp 1540cs Digital Laser Copier,879.984,37.5,High Profit,2,High
+CA-2018-127698,01-12-2018,MikeVittorini,Consumer,Phones,Jabra Supreme Plus Driver Edition Headset,863.928,10,Medium profit,0,High
+CA-2018-156685,08-07-2018,ScotCoram,Corporate,Phones,Cisco SPA 502G IP Phone,863.64,12.5,High Profit,2,High
+CA-2018-140382,23-06-2018,RubenDartt,Consumer,Phones,Nortel Meridian M3904 Professional Digital phone,862.344,11.25,Medium profit,2,High
+CA-2017-145814,19-11-2017,KatherineDucich,Consumer,Phones,Aastra 6757i CT Wireless VoIP phone,861.76,29,High Profit,5,High
+CA-2018-150350,23-08-2018,MaxwellSchwartz,Consumer,Machines,Okidata C331dn Printer,837.6,7.5,Medium profit,7,High
+CA-2016-125556,14-11-2016,MarisLaWare,Consumer,Phones,Polycom SoundPoint Pro SE-225 Corded phone,832.93,28,High Profit,2,High
+CA-2019-151981,06-08-2019,GaryMitchum,Home Office,Phones,"Ativa D5772 2-Line 5.8GHz Digital Expandable Corded/Cordless Phone System with Answering & Caller ID/Call Waiting, Black/Silver",824.95,30,High Profit,6,High
+CA-2018-152471,08-07-2018,ZuschussDonatelli,Consumer,Phones,Jabra SPEAK 410 Multidevice Speakerphone,823.96,6.25,Medium profit,0,High
+US-2017-164308,24-09-2017,SteveCarroll,Home Office,Phones,AT&T 1080 Phone,821.94,26,High Profit,3,High
+CA-2018-152555,29-03-2018,MariaEtezadi,Home Office,Phones,Jabra BIZ 2300 Duo QD Duo Corded Headset,812.736,7.5,Medium profit,4,High
+CA-2017-102876,07-09-2017,LisaRyan,Corporate,Phones,Samsung Galaxy Note 3,791.964,-16.66666667,Low Profit,7,High
+CA-2017-165050,07-12-2017,AlanHwang,Consumer,Phones,Digium D40 VoIP phone,773.94,29,High Profit,2,High
+CA-2016-110786,29-12-2016,AnthonyJohnson,Corporate,Machines,DYMO CardScan Personal V9 Business Card Scanner,767.952,37.5,High Profit,4,High
+CA-2016-138940,11-04-2016,GaryMitchum,Home Office,Phones,Jawbone JAMBOX Wireless Bluetooth Speaker,758.352,35,High Profit,5,High
+CA-2016-103492,10-10-2016,CraigMolinari,Corporate,Phones,Cisco 8x8 Inc. 6753i IP Business Phone System,755.944,8.75,Medium profit,5,High
+US-2017-154389,27-11-2017,EugeneHildebrand,Home Office,Phones,LG Exalt,748.752,-21.66666667,Low Profit,6,High
+US-2016-167262,31-10-2016,AmyCox,Consumer,Phones,Plantronics HL10 Handset Lifter,742.336,11.25,Medium profit,3,High
+CA-2017-142202,18-09-2017,JustinRitter,Corporate,Accessories,Enermax Acrylux Wireless Keyboard,717.12,21.25,High Profit,5,High
+CA-2018-118626,15-08-2018,JohnCastell,Consumer,Phones,HTC One Mini,705.544,10,Medium profit,5,High
+US-2016-147627,20-01-2016,HunterLopez,Consumer,Phones,Apple iPhone 5C,699.93,26,High Profit,6,High
+CA-2019-113481,02-01-2019,AaronSmayling,Corporate,Machines,Cisco CP-7937G Unified IP Conference Station Phone,695.7,-4,Low Profit,2,High
+CA-2018-158260,04-11-2018,CindyChapman,Consumer,Machines,Okidata B400 Printer,686.4,11.25,Medium profit,4,High
+CA-2016-146969,29-09-2016,ArthurPrichep,Consumer,Machines,Star Micronics TSP800 TSP847IIU Receipt Printer,686.32,32.5,High Profit,4,High
+US-2019-159205,31-03-2019,DanielByrd,Home Office,Phones,Vtech CS6719,671.93,28,High Profit,2,High
+CA-2017-130113,27-12-2017,AaronHawkins,Corporate,Phones,Geemarc AmpliPOWER60,668.16,11.25,Medium profit,4,High
+CA-2017-126557,12-07-2017,RobLucas,Consumer,Phones,GE 2-Jack Phone Line Splitter,659.168,7.5,Medium profit,5,High
+CA-2018-139395,12-12-2018,MatthewGrinstein,Home Office,Phones,Jabra SPEAK 410,657.93,28,High Profit,6,High
+CA-2019-109183,04-12-2019,LenaRadford,Consumer,Machines,Okidata C610n Printer,649,-42,Low Profit,5,High
+US-2017-159982,28-11-2017,DanReichenbach,Corporate,Phones,Logitech Mobile Speakerphone P710e - speaker phone,647.904,8.75,Medium profit,6,High
+CA-2016-162775,13-01-2016,ChrisSelesnick,Corporate,Accessories,Plantronics S12 Corded Telephone Headset System,646.74,40,High Profit,2,High
+CA-2018-133550,31-07-2018,KenLonsdale,Consumer,Phones,ClearOne Communications CHAT 70 OC Speaker Phone,635.96,26,High Profit,6,High
+CA-2016-128846,07-04-2016,RolandSchwarz,Corporate,Phones,AT&T TR1909W,629.95,26,High Profit,5,High
+CA-2019-159156,13-11-2019,KenBrennan,Corporate,Phones,Nokia Lumia 925,629.95,26,High Profit,3,High
+CA-2018-163804,02-12-2018,DeborahBrumfield,Home Office,Phones,VTech DS6151,629.95,28,High Profit,6,High
+CA-2017-127173,26-09-2017,GeneMcClure,Consumer,Machines,Ativa MDM8000 8-Sheet Micro-Cut Shredder,629.93,47,High Profit,7,High
+CA-2019-157273,30-01-2019,SamZeldin,Home Office,Phones,Mitel 5320 IP Phone VoIP phone,604.768,10,Medium profit,3,High
+CA-2016-120838,23-03-2016,PatrickO'Donnell,Consumer,Phones,Ooma Telo VoIP Home Phone System,604.752,6.25,Medium profit,3,High
+US-2017-166520,16-07-2017,KatrinaEdelman,Corporate,Accessories,Kensington Orbit Wireless Mobile Trackball for PC and Mac,599.9,32,High Profit,3,High
+CA-2019-121503,03-07-2019,FrankHawley,Corporate,Machines,Hewlett-Packard Deskjet 5550 Printer,597.132,8.333333333,Medium profit,3,High
+CA-2016-162992,19-12-2016,BartPistole,Corporate,Phones,Wi-Ex zBoost YX540 Cellular Phone Signal Booster,583.8,12.5,Medium profit,2,High
+CA-2016-124688,27-08-2016,CoreyCatlett,Corporate,Phones,GE 30522EE2,579.95,29,High Profit,2,High
+CA-2016-140732,11-11-2016,MattAbelman,Home Office,Phones,Mophie Juice Pack Helium for iPhone,575.928,10,Medium profit,2,High
+CA-2016-152618,14-03-2016,RickBensley,Home Office,Machines,Hewlett-Packard Deskjet 6540 Color Inkjet Printer,574.91,27.14285714,High Profit,3,High
+CA-2017-140557,07-09-2017,TanjaNorvell,Home Office,Accessories,Razer Kraken PRO Over Ear PC and Music Headset,559.93,30,High Profit,4,High
+CA-2016-158281,02-09-2016,AndyGerbode,Corporate,Machines,Epson TM-T88V Direct Thermal Printer - Monochrome - Desktop,559.71,-21.66666667,Low Profit,5,High
+CA-2019-116953,24-04-2019,SusanVittorini,Consumer,Phones,AT&T 841000 Phone,552,6.25,Medium profit,1,High
+CA-2019-105333,30-11-2019,VictorPreis,Home Office,Phones,Panasonic Business Telephones KX-T7736,546.06,30,High Profit,4,High
+CA-2019-161410,26-06-2019,ChrisCortes,Consumer,Phones,Plantronics Voyager Pro HD - Bluetooth Headset,545.916,13.33333333,Medium profit,7,High
+CA-2019-133256,26-06-2019,TracyHopkins,Home Office,Phones,Nortel Networks T7316 E Nt8 B27,543.92,25,High Profit,1,High
+CA-2016-129147,02-11-2016,LizCarlisle,Consumer,Phones,Polycom CX300 Desktop Phone USB VoIP phone,539.964,-20,Low Profit,4,High
+CA-2017-138485,27-02-2017,NoraPaige,Consumer,Accessories,Microsoft Natural Keyboard Elite,538.92,15,Medium profit,2,High
+CA-2017-111206,18-07-2017,RolandFjeld,Consumer,Accessories,Logitech G35 7.1-Channel Surround Sound Headset,519.96,34,High Profit,4,High
+CA-2019-122364,24-09-2019,FrankAtkinson,Corporate,Machines,Socket Bluetooth Cordless Hand Scanner (CHS),506.28,35,High Profit,5,High
+CA-2017-122756,03-12-2017,DeanKatz,Corporate,Machines,Lexmark MarkNet N8150 Wireless Print Server,482.34,-70,Low Profit,4,Medium
+CA-2019-126928,17-09-2019,GaryZandusky,Consumer,Machines,Lexmark 20R1285 X6650 Wireless All-in-One Printer,480,47,High Profit,6,Medium
+CA-2017-161767,20-11-2017,GraceKelly,Corporate,Machines,NeatDesk Desktop Scanner & Digital Filing System,479.988,11.66666667,Medium profit,4,Medium
+CA-2019-111269,16-06-2019,ChristineSundaresam,Consumer,Accessories,Logitech Wireless Performance Mouse MX for PC and Mac,479.952,22.5,High Profit,2,Medium
+CA-2019-163902,02-03-2019,MaribethYedwab,Corporate,Accessories,Logitech G13 Programmable Gameboard with LCD Display,479.94,11,Medium profit,6,Medium
+CA-2017-106257,13-04-2017,EugeneBarchas,Consumer,Phones,Polycom CX600 IP Phone VoIP phone,479.92,8.75,Medium profit,4,Medium
+CA-2018-125094,05-11-2018,NoraPreis,Consumer,Accessories,Cherry 142-key Programmable Keyboard,479.72,11,Medium profit,4,Medium
+US-2016-133949,31-12-2016,JamesLanier,Home Office,Phones,Panasonic KX TS3282W Corded phone,475.944,12.5,Medium profit,0,Medium
+CA-2016-106971,02-09-2016,BryanMills,Consumer,Accessories,Logitech Gaming G510s - Keyboard,475.944,20,Medium profit,6,Medium
+CA-2019-149699,22-12-2019,ChadMcGuire,Consumer,Accessories,Kensington Expert Mouse Optical USB Trackball for PC or Mac,474.95,30,High Profit,2,Medium
+CA-2019-126788,05-06-2019,AdrianBarton,Consumer,Phones,LG G3,470.376,11.25,Medium profit,1,Medium
+CA-2016-140795,01-02-2016,BradleyDrucker,Consumer,Accessories,Enermax Aurora Lite Keyboard,468.9,44,High Profit,2,Medium
+CA-2018-118311,24-10-2018,EmilyDucich,Home Office,Accessories,NETGEAR N750 Dual Band Wi-Fi Gigabit Router,450,36,High Profit,4,Medium
+US-2019-166037,28-01-2019,CraigLeslie,Home Office,Accessories,Plantronics Audio 478 Stereo USB Headset,449.91,35,High Profit,4,Medium
+CA-2016-125829,04-11-2016,WilliamBrown,Consumer,Machines,Hewlett-Packard Deskjet D4360 Printer,447.968,31.25,High Profit,7,Medium
+CA-2017-117884,22-03-2017,DebraCatini,Consumer,Accessories,Logitech G602 Wireless Gaming Mouse,447.944,20,Medium profit,0,Medium
+CA-2016-140816,20-12-2016,TobyCarlisle,Consumer,Accessories,Logitech G430 Surround Sound Gaming Headset with Dolby 7.1 Technology,447.944,20,Medium profit,0,Medium
+CA-2017-125416,02-11-2017,KellyCollister,Consumer,Accessories,Logitech K350 2.4Ghz Wireless Keyboard,447.93,11,Medium profit,0,Medium
+CA-2019-108329,09-12-2019,LaurelElliston,Consumer,Phones,Nortel Business Series Terminal T7208 Digital phone,444.768,10,Medium profit,5,Medium
+CA-2019-152807,30-10-2019,MickCrebagga,Consumer,Accessories,First Data FD10 PIN Pad,442.4,-12.5,Low Profit,4,Medium
+CA-2018-101987,24-06-2018,HunterLopez,Consumer,Phones,Panasonic KX TS208W Corded phone,440.91,28,High Profit,6,Medium
+US-2017-156496,10-08-2017,WilliamBrown,Consumer,Phones,AT&T 1080 Corded phone,438.368,8.75,Medium profit,6,Medium
+CA-2016-168984,26-11-2016,NatalieWebber,Consumer,Phones,Jawbone MINI JAMBOX Wireless Bluetooth Speaker,438.336,-20,Low Profit,6,Medium
+CA-2019-112431,12-10-2019,RobertWaldorf,Consumer,Accessories,SanDisk Cruzer 64 GB USB Flash Drive,435.84,30,High Profit,2,Medium
+US-2018-139087,17-07-2018,DennisKane,Consumer,Accessories,First Data TMFD35 PIN Pad,428.4,21,Medium profit,5,Medium
+CA-2018-101966,14-07-2018,BryanMills,Consumer,Phones,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,419.944,12.5,Medium profit,2,Medium
+CA-2017-126725,17-11-2017,BrianStugart,Consumer,Phones,RCA ViSYS 25825 Wireless digital phone,415.968,12.5,Medium profit,4,Medium
+CA-2016-166191,05-12-2016,DavidKendrick,Corporate,Accessories,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,408.744,18.75,Medium profit,4,Medium
+CA-2019-118346,23-07-2019,PhilisseOvercash,Home Office,Accessories,Logitech G600 MMO Gaming Mouse,399.95,36,High Profit,1,Medium
+CA-2018-134208,17-09-2018,CindyStewart,Consumer,Machines,Lexmark X 9575 Professional All-in-One Color Printer,396,48,High Profit,6,Medium
+CA-2019-124205,15-09-2019,TheresaCoyne,Corporate,Phones,Plantronics 81402,395.94,26,High Profit,4,Medium
+CA-2019-134565,11-06-2019,TomBoeckenhauer,Consumer,Machines,Cisco Desktop Collaboration Experience DX650 IP Video Phone,385.8,33.75,High Profit,2,Medium
+CA-2018-114489,05-12-2018,JustinEllison,Corporate,Phones,Plantronics Cordless Phone Headset with In-line Volume - M214C,384.45,27,High Profit,4,Medium
+CA-2018-136924,14-07-2018,ErinSmith,Corporate,Phones,LG Electronics Tone+ HBS-730 Bluetooth Headset,380.864,10,Medium profit,3,Medium
+CA-2016-100006,07-09-2016,DennisKane,Consumer,Phones,AT&T EL51110 DECT,377.97,29,High Profit,6,Medium
+US-2019-163300,15-09-2019,EricaSmith,Consumer,Phones,Panasonic KX-TG6844B Expandable Digital Cordless Telephone,369.544,8.75,Medium profit,6,Medium
+CA-2019-137414,02-10-2019,ChadMcGuire,Consumer,Machines,Ricoh - Ink Collector Unit for GX3000 Series Printers,369.16,8.75,Medium profit,4,Medium
+CA-2018-108882,09-01-2018,LauraArmstrong,Corporate,Accessories,Logitech G500s Laser Gaming Mouse with Adjustable Weight Tuning,349.95,34,High Profit,6,Medium
+CA-2016-116834,11-10-2016,Deanpercer,Home Office,Accessories,WD My Passport Ultra 1TB Portable External Hard Drive,345,17,Medium profit,5,Medium
+CA-2018-164924,10-07-2018,ErinAshbrook,Corporate,Machines,"Brother MFC-9340CDW LED All-In-One Printer, Copier Scanner",341.991,-93.33333333,Low Profit,0,Medium
+CA-2019-100314,29-09-2019,AnnSteele,Home Office,Machines,Wasp CCD Handheld Bar Code Reader,336.51,13.33333333,Medium profit,6,Medium
+CA-2018-125318,06-06-2018,RoyCollins,Consumer,Phones,Cisco Small Business SPA 502G VoIP phone,328.224,8.75,Medium profit,7,Medium
+CA-2016-169446,19-12-2016,SperosGoranitis,Consumer,Phones,RCA ViSYS 25425RE1 Corded phone,323.976,11.25,Medium profit,6,Medium
+CA-2016-100867,19-10-2016,EugeneHildebrand,Home Office,Phones,RCA Visys Integrated PBX 8-Line Router,321.552,6.25,Medium profit,5,Medium
+CA-2017-123232,14-12-2017,DougJacobs,Consumer,Phones,HTC One,319.968,11.25,Medium profit,2,Medium
+CA-2018-160535,25-11-2018,BarryPond,Corporate,Machines,Konica Minolta magicolor 1690MF Multifunction Printer,319.92,37,High Profit,5,Medium
+CA-2016-110100,25-04-2016,LenaCreighton,Consumer,Phones,AT&T CL2909,302.376,12.5,Medium profit,4,Medium
+CA-2017-110870,12-12-2017,KarenDaniels,Consumer,Accessories,Logitech Wireless Marathon Mouse M705,299.94,43,High Profit,3,Medium
+CA-2017-123673,30-10-2017,CathyHwang,Home Office,Phones,Panasonic KX T7736-B Digital phone,299.9,25,Medium profit,2,Medium
+CA-2019-110905,10-09-2019,RobertWaldorf,Consumer,Accessories,Logitech G105 Gaming Keyboard,296.85,18,Medium profit,5,Medium
+CA-2018-145730,03-03-2018,ChrisCortes,Consumer,Machines,Canon PC170 Desktop Personal Copier,287.91,11.66666667,Medium profit,5,Medium
+CA-2016-124730,26-11-2016,LynnSmith,Consumer,Phones,ClearSounds CSC500 Amplified Spirit Phone Corded phone,279.96,28,Medium profit,0,Medium
+CA-2019-140963,10-06-2019,MichelleTran,Home Office,Phones,iHome FM Clock Radio with Lightning Dock,279.96,6.25,Medium profit,3,Medium
+CA-2018-142524,04-09-2018,MickBrown,Consumer,Accessories,Sony Micro Vault Click 16 GB USB 2.0 Flash Drive,279.95,24,Medium profit,4,Medium
+US-2018-144547,10-11-2018,MaxwellSchwartz,Consumer,Accessories,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver,279.944,17.5,Medium profit,4,Medium
+CA-2017-135489,19-09-2017,GiuliettaWeimer,Consumer,Phones,PureGear Roll-On Screen Protector,279.86,48,High Profit,3,Medium
+CA-2017-103135,24-07-2017,ShirleySchmidt,Home Office,Accessories,Anker Ultra-Slim Mini Bluetooth 3.0 Wireless Keyboard,279.86,23,Medium profit,4,Medium
+CA-2019-128965,17-04-2019,PamelaStobb,Consumer,Accessories,Logitech Wireless Touch Keyboard K400,274.89,17,Medium profit,5,Medium
+CA-2016-153927,12-08-2016,LaurenLeatherbury,Consumer,Accessories,"Maxell 74 Minute CD-R Spindle, 50/Pack",272.61,36,Medium profit,1,Medium
+US-2018-103674,06-12-2018,AnnePryor,Home Office,Phones,Avaya 5410 Digital phone,271.96,10,Medium profit,4,Medium
+CA-2019-165491,20-03-2019,HelenWasserman,Corporate,Accessories,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,265.93,24,Medium profit,4,Medium
+CA-2017-124800,26-09-2017,RickWilson,Corporate,Phones,Samsung Rugby III,263.96,8.75,Medium profit,4,Medium
+US-2017-151407,08-11-2017,RobDowd,Consumer,Phones,Cisco SPA508G,263.96,29,Medium profit,4,Medium
+US-2019-129777,03-07-2019,FrankMerwin,Home Office,Accessories,"TRENDnet 56K USB 2.0 Phone, Internet and Fax Modem",258.9,36,Medium profit,6,Medium
+CA-2016-110184,12-07-2016,BenFerrer,Home Office,Phones,GE DSL Phone Line Filter,255.936,11.25,Medium profit,4,Medium
+US-2018-168620,24-12-2018,RossBaird,Home Office,Accessories,Microsoft Sculpt Comfort Mouse,255.68,30,Medium profit,4,Medium
+CA-2016-134215,04-08-2016,MarinaLichtenstein,Corporate,Accessories,Maxell 4.7GB DVD-R,255.42,41,High Profit,4,Medium
+CA-2016-132962,13-09-2016,JessicaMyrick,Consumer,Accessories,Hypercom P1300 Pinpad,252,21.25,Medium profit,3,Medium
+CA-2016-162089,30-03-2016,MarkPacker,Home Office,Phones,Innergie mMini Combo Duo USB Travel Charging Kit,251.944,35,Medium profit,2,Medium
+CA-2016-106439,31-10-2016,GregGuthrie,Corporate,Accessories,Maxell LTO Ultrium - 800 GB,251.91,19,Medium profit,4,Medium
+US-2018-169369,12-12-2018,ErinCreighton,Consumer,Accessories,Case Logic 2.4GHz Wireless Keyboard,249.95,8,Medium profit,6,Medium
+US-2016-150574,19-12-2016,MikeKennedy,Consumer,Accessories,Belkin QODE FastFit Bluetooth Keyboard,247.8,-7.5,Low Profit,6,Medium
+CA-2018-113845,20-11-2018,FrankAtkinson,Corporate,Phones,Grandstream GXP2100 Mainstream Business Phone,244.768,10,Medium profit,5,Medium
+CA-2016-165309,11-11-2016,KarenDaniels,Consumer,Phones,Classic Ivory Antique Telephone ZL1810,241.176,6.25,Medium profit,4,Medium
+CA-2019-128076,02-02-2019,BillOverfelt,Corporate,Machines,"HP Officejet Pro 8600 e-All-In-One Printer, Copier, Scanner, Fax",239.984,16.25,Medium profit,5,Medium
+CA-2019-141719,17-11-2019,EmilyGrady,Consumer,Accessories,Logitech Illuminated - Keyboard,239.96,35,Medium profit,4,Medium
+CA-2017-102855,05-04-2017,JenniferFerguson,Consumer,Accessories,SanDisk Ultra 64 GB MicroSDHC Class 10 Memory Card,239.94,11,Medium profit,1,Medium
+US-2019-102904,13-11-2019,CassandraBrandow,Consumer,Accessories,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand,239.92,10,Medium profit,7,Medium
+CA-2017-130883,26-09-2017,TracyBlumstein,Consumer,Accessories,Microsoft Arc Touch Mouse,239.8,20,Medium profit,6,Medium
+CA-2017-129532,08-12-2017,YanaSorensen,Corporate,Accessories,WD My Passport Ultra 500GB Portable External Hard Drive,236,17,Medium profit,4,Medium
+CA-2019-133046,27-07-2019,DennisKane,Consumer,Accessories,Sony Micro Vault Click 8 GB USB 2.0 Flash Drive,234.95,14,Medium profit,5,Medium
+US-2019-101840,06-02-2019,SibellaParks,Corporate,Phones,Grandstream GXP1160 VoIP phone,227.46,29,Medium profit,6,Medium
+CA-2017-109386,08-11-2017,RobHaberlin,Consumer,Phones,AT&T 17929 Lendline Telephone,226.2,26,Medium profit,5,Medium
+CA-2018-153157,11-09-2018,TrudyBrown,Consumer,Phones,Plantronics Encore H101 Dual Earpieces Headset,224.75,28,Medium profit,3,Medium
+CA-2019-164028,24-11-2019,JohnLee,Consumer,Accessories,Memorex Mini Travel Drive 16 GB USB 2.0 Flash Drive,223.58,39,Medium profit,6,Medium
+CA-2018-140935,10-11-2018,AaronBergman,Consumer,Phones,Samsung Convoy 3,221.98,28,Medium profit,2,Medium
+CA-2019-122700,26-11-2019,LizThompson,Consumer,Phones,Motorola L804,220.752,-18.33333333,Low Profit,4,Medium
+CA-2019-113355,01-12-2019,SarahJordon,Consumer,Phones,Cisco SPA112 2 Port Phone Adapter,219.8,11.25,Medium profit,4,Medium
+CA-2017-139164,23-06-2017,ChristineSundaresam,Consumer,Phones,"Plantronics CS 50-USB - headset - Convertible, Monaural",217.584,8.75,Medium profit,5,Medium
+CA-2016-110555,11-04-2016,MichelleMoray,Consumer,Accessories,Memorex Mini Travel Drive 64 GB USB 2.0 Flash Drive,217.44,42,Medium profit,7,Medium
+CA-2019-106859,13-03-2019,BenjaminFarhat,Home Office,Accessories,Logitech Wireless Headset H600 Over-The-Head Design,214.95,41,Medium profit,5,Medium
+CA-2016-143336,27-08-2016,ZuschussDonatelli,Consumer,Phones,Cisco SPA 501G IP Phone,213.48,7.5,Medium profit,5,Medium
+CA-2019-100111,20-09-2019,SethVernon,Consumer,Accessories,"Logitech Wireless Boombox Speaker - portable - wireless, wired",212.8,45,Medium profit,6,Medium
+US-2019-160465,21-07-2019,SeanWendt,Home Office,Phones,Dexim XPower Skin Super-Thin Power Case for iPhone 5 - Black,210.564,-25,Low Profit,5,Medium
+CA-2016-128839,08-09-2016,TedTrevino,Consumer,Machines,"Epson WorkForce WF-2530 All-in-One Printer, Copier Scanner",209.97,43,Medium profit,5,Medium
+CA-2019-135909,13-10-2019,JaneWaco,Corporate,Accessories,Logitech Media Keyboard K200,209.94,19,Medium profit,7,Medium
+CA-2017-155334,30-07-2017,HelenAndreada,Consumer,Accessories,Logitech 910-002974 M325 Wireless Mouse for Web Scrolling,209.93,44,Medium profit,1,Medium
+US-2017-115238,30-04-2017,JaneWaco,Corporate,Phones,"iKross Bluetooth Portable Keyboard + Cell Phone Stand Holder + Brush for Apple iPhone 5S 5C 5, 4S 4",209.5,28,Medium profit,4,Medium
+CA-2019-113705,27-03-2019,LenaCacioppo,Consumer,Phones,Panasonic KX - TS880B Telephone,206.1,27,Medium profit,2,Medium
+CA-2019-104066,05-12-2019,QuincyJones,Corporate,Accessories,Logitech ClearChat Comfort/USB Headset H390,205.03,33,Medium profit,5,Medium
+CA-2017-122826,23-06-2017,RickDuston,Consumer,Phones,Pyle PRT45 Retro Home Telephone,201.568,11.25,Medium profit,2,Medium
+CA-2019-120376,22-12-2019,TheonePippenger,Consumer,Accessories,Microsoft Wireless Mobile Mouse 4000,199.95,32,Medium profit,3,Medium
+CA-2019-154116,15-12-2019,KhloeMiller,Consumer,Phones,Panasonic KX TS3282B Corded phone,196.776,7.5,Medium profit,4,Medium
+CA-2016-142048,22-06-2016,JoelEaton,Consumer,Accessories,KeyTronic 6101 Series - Keyboard - Black,196.752,28.75,Medium profit,3,Medium
+CA-2018-134474,05-01-2018,AnthonyJohnson,Corporate,Accessories,Logitech MX Performance Wireless Mouse,191.472,21.25,Medium profit,2,Medium
+CA-2018-159023,03-11-2018,NatalieWebber,Consumer,Machines,Okidata B401 Printer,179.991,-140,Low Profit,2,Medium
+CA-2018-113621,01-12-2018,JoelEaton,Consumer,Phones,JBL Micro Wireless Portable Bluetooth Speaker,179.97,25,Medium profit,4,Medium
+CA-2019-117457,08-12-2019,KeithHerrera,Consumer,Accessories,Sony 64GB Class 10 Micro SDHC R40 Memory Card,179.95,21,Medium profit,4,Medium
+CA-2018-168844,31-05-2018,NeomaMurray,Consumer,Phones,Jackery Bar Premium Fast-charging Portable Charger,179.7,49,Medium profit,6,Medium
+CA-2018-145177,10-11-2018,PaulProst,Home Office,Accessories,"Memorex 25GB 6X Branded Blu-Ray Recordable Disc, 30/Pack",178.92,-16.25,Low Profit,4,Medium
+CA-2016-167850,09-08-2016,AndyGerbode,Corporate,Phones,AT&T 1070 Corded Phone,178.384,12.5,Medium profit,7,Medium
+US-2018-139710,09-06-2018,GregMatthias,Consumer,Phones,Avaya 4621SW VoIP phone,177.48,11.25,Medium profit,6,Medium
+CA-2016-123260,26-08-2016,FrankMerwin,Home Office,Accessories,SanDisk Ultra 32 GB MicroSDHC Class 10 Memory Card,176.8,13,Medium profit,4,Medium
+CA-2017-135853,11-12-2017,CynthiaArntzen,Consumer,Accessories,Maxell 4.7GB DVD+RW 3/Pack,175.23,35,Medium profit,3,Medium
+CA-2019-152310,12-08-2019,DanaKaydos,Consumer,Accessories,"Perixx PERIBOARD-512B, Ergonomic Split Keyboard",174.95,7,Medium profit,7,Medium
+CA-2017-153752,06-12-2017,RoseO'Brian,Consumer,Phones,AT&T CL82213,173.94,29,Medium profit,5,Medium
+CA-2016-126760,26-07-2016,KunstMiller,Consumer,Accessories,Logitech Illuminated Ultrathin Keyboard with Backlighting,170.97,41,Medium profit,7,Medium
+US-2019-106131,14-01-2019,TracyPoddar,Corporate,Accessories,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,169.064,-8.75,Low Profit,2,Medium
+CA-2016-106376,05-12-2016,BrendanSweed,Corporate,Phones,netTALK DUO VoIP Telephone Service,167.968,37.5,Medium profit,5,Medium
+US-2019-136679,14-11-2019,XylonaPreis,Consumer,Accessories,V7 USB Numeric Keypad,167.952,-16.25,Low Profit,4,Medium
+CA-2018-104150,03-08-2018,AlexGrayson,Consumer,Accessories,Sony Micro Vault Click 4 GB USB 2.0 Flash Drive,167.28,14,Medium profit,2,Medium
+CA-2019-101245,27-11-2019,LindsayWilliams,Corporate,Accessories,Enermax Briskie RF Wireless Keyboard and Mouse Combo,166.16,36,Medium profit,6,Medium
+US-2019-103247,05-10-2019,PhillinaOber,Home Office,Phones,Motorola HK250 Universal Bluetooth Headset,160.93,2,Medium profit,3,Medium
+CA-2018-169838,25-11-2018,BrendaBowman,Corporate,Accessories,Memorex Mini Travel Drive 32 GB USB 2.0 Flash Drive,160,39,Medium profit,4,Medium
+US-2018-151862,01-03-2018,OdellaNelson,Corporate,Phones,RCA ViSYS 25423RE1 Corded phone,159.984,8.75,Medium profit,7,Medium
+CA-2018-100993,05-02-2018,AnnieZypern,Consumer,Phones,Anker Astro 15000mAh USB Portable Charger,159.968,-20,Low Profit,5,Medium
+CA-2018-127236,29-03-2018,TroyBlackwell,Consumer,Phones,Clearsounds A400,158.376,-23.33333333,Low Profit,4,Medium
+CA-2016-115049,26-09-2016,MichaelMoore,Consumer,Accessories,"Maxell Pro 80 Minute CD-R, 10/Pack",153.824,25,Medium profit,5,Medium
+CA-2019-102974,19-09-2019,DavePoirier,Corporate,Accessories,Microsoft Natural Ergonomic Keyboard 4000,149.95,21,Medium profit,5,Medium
+CA-2018-105732,13-09-2018,AlejandroGrove,Consumer,Phones,"BlueLounge Milo Smartphone Stand, White/Metallic",149.95,28,Medium profit,5,Medium
+CA-2017-113901,19-10-2017,NicoleHansen,Corporate,Phones,OtterBox Defender Series Case - Samsung Galaxy S4,149.95,30,Medium profit,5,Medium
+CA-2017-132486,23-10-2017,JayFein,Consumer,Accessories,Maxell DVD-RAM Discs,148.32,43,Medium profit,4,Medium
+CA-2019-120999,10-09-2019,LindaCazamias,Corporate,Phones,Panasonic Kx-TS550,147.168,11.25,Medium profit,5,Medium
+CA-2018-151148,12-09-2018,PhilisseOvercash,Home Office,Phones,Lunatik TT5L-002 Taktik Strike Impact Protection System for iPhone 5,146.952,6.25,Medium profit,1,Medium
+CA-2016-124737,23-08-2016,ArthurPrichep,Consumer,Phones,Cisco SPA525G2 IP Phone - Wireless,143.64,7.5,Medium profit,4,Medium
+CA-2016-159800,28-11-2016,SheriGordon,Consumer,Accessories,Micropad Numeric Keypads,139.93,25,Medium profit,3,Medium
+US-2019-104437,27-01-2019,TobyGnade,Consumer,Phones,Jensen SMPS-640 - speaker phone,137.94,26,Medium profit,4,Medium
+CA-2018-134803,28-05-2018,ClayLudtke,Consumer,Accessories,Imation Clip USB flash drive - 8 GB,131.6,6,Medium profit,6,Medium
+CA-2019-129581,11-12-2019,KatherineNockton,Corporate,Phones,Plantronics MX500i Earset,128.85,3,Medium profit,7,Medium
+CA-2019-151008,07-09-2019,JustinMacKendrick,Consumer,Phones,Motorla HX550 Universal Bluetooth Headset,126.56,37.5,Medium profit,1,Medium
+US-2017-136427,20-06-2017,JustinMacKendrick,Consumer,Phones,Griffin GC36547 PowerJolt SE Lightning Charger,125.944,12.5,Medium profit,3,Medium
+CA-2017-108665,06-07-2017,KalycaMeade,Corporate,Phones,OtterBox Commuter Series Case - Samsung Galaxy S4,124.95,2,Medium profit,4,Medium
+US-2018-115441,25-07-2018,SallyHughsby,Corporate,Accessories,Memorex Froggy Flash Drive 8 GB,124.25,39,Medium profit,3,Medium
+US-2018-127971,20-11-2018,DavidWiener,Corporate,Phones,Samsung HM1900 Bluetooth Headset,122.92,37.5,Medium profit,7,Medium
+CA-2019-128944,19-06-2019,KatharineHarms,Corporate,Accessories,"Memorex 25GB 6X Branded Blu-Ray Recordable Disc, 15/Pack",122.328,1.25,Medium profit,2,Medium
+CA-2019-120168,25-05-2019,TrudyBrown,Consumer,Accessories,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,120,11,Medium profit,0,Medium
+CA-2017-103205,08-12-2017,JoelJenkins,Home Office,Phones,Nokia Lumia 521 (T-Mobile),119.96,10,Medium profit,2,Medium
+US-2019-118598,16-11-2019,CharlotteMelton,Consumer,Phones,iOttie HLCRIO102 Car Mount,119.94,5,Medium profit,0,Medium
+US-2018-135720,11-12-2018,FredMcMath,Consumer,Accessories,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,119.8,25,Medium profit,2,Medium
+CA-2019-152856,08-09-2019,RolandSchwarz,Corporate,Accessories,Memorex Micro Travel Drive 32 GB,116.832,28.75,Medium profit,2,Medium
+CA-2018-137673,05-09-2018,MarinaLichtenstein,Corporate,Accessories,HP Standard 104 key PS/2 Keyboard,116,25,Medium profit,5,Medium
+CA-2018-111318,23-07-2018,IvanListon,Consumer,Phones,Griffin GC17055 Auxiliary Audio Cable,115.136,10,Medium profit,3,Medium
+CA-2017-108532,29-08-2017,ChadCunningham,Home Office,Accessories,Logitech Desktop MK120 Mouse and keyboard Combo,114.52,10,Medium profit,4,Medium
+CA-2016-159121,26-07-2016,JackO'Briant,Corporate,Accessories,Memorex Micro Travel Drive 16 GB,111.93,31,Medium profit,6,Medium
+CA-2017-119879,21-11-2017,ShahidShariari,Consumer,Phones,"Logitech B530 USB Headset - headset - Full size, Binaural",110.97,-21.66666667,Low Profit,4,Medium
+CA-2017-148873,01-10-2017,EricMurdock,Consumer,Accessories,Lenovo 17-Key USB Numeric Keypad,108.768,2.5,Medium profit,4,Medium
+CA-2017-104129,27-02-2017,ErinSmith,Corporate,Phones,i.Sound Portable Power - 8000 mAh,105.98,1,Medium profit,3,Medium
+CA-2018-159730,17-09-2018,SanjitJacobs,Home Office,Phones,Clarity 53712,105.584,7.5,Medium profit,4,Medium
+CA-2018-136021,14-08-2018,JillMatthias,Consumer,Machines,Texas Instruments TI-34 Scientific Calculator,105.552,33.75,Medium profit,4,Medium
+US-2019-139577,01-10-2019,TanjaNorvell,Home Office,Accessories,Sony 32GB Class 10 Micro SDHC R40 Memory Card,104.75,21,Medium profit,5,Medium
+CA-2016-129364,08-12-2016,TimBrockman,Consumer,Accessories,SanDisk Ultra 16 GB MicroSDHC Class 10 Memory Card,103.92,-17.5,Low Profit,5,Medium
+CA-2019-140844,19-06-2019,AllenRosenblatt,Corporate,Accessories,Sony 16GB Class 10 Micro SDHC R40 Memory Card,103.12,10,Medium profit,4,Medium
+CA-2016-128524,11-11-2016,MaryZewe,Corporate,Accessories,Belkin Standard 104 key USB Keyboard,102.13,15,Medium profit,2,Medium
+US-2016-105137,10-10-2016,RichardBierner,Consumer,Machines,Hewlett-Packard Deskjet F4180 All-in-One Color Ink-jet - Printer / copier / scanner,101.994,-70,Low Profit,0,Medium
+CA-2018-163167,28-11-2018,RandyFerguson,Corporate,Accessories,Kingston Digital DataTraveler 32GB USB 2.0,101.7,6,Medium profit,3,Medium
+CA-2019-166856,18-09-2019,TonySayre,Consumer,Accessories,Kingston Digital DataTraveler 64GB USB 2.0,101.34,8,Medium profit,4,Medium
+CA-2018-106894,07-02-2018,ChristinaAnderson,Consumer,Accessories,Micro Innovations USB RF Wireless Keyboard with Mouse,100,21,Medium profit,0,Medium
+CA-2019-161893,23-01-2019,HaroldPawlan,Home Office,Accessories,Logitech Wireless Anywhere Mouse MX for PC and Mac,95.984,12.5,Medium profit,4,low
+CA-2019-102610,04-11-2019,ChristinaAnderson,Consumer,Accessories,Logitech M510 Wireless Mouse,95.976,16.25,Medium profit,4,low
+CA-2018-108581,20-06-2018,ErinAshbrook,Corporate,Accessories,Logitech Trackman Marble Mouse,95.968,27.5,Medium profit,6,low
+CA-2018-124506,11-11-2018,BrendaBowman,Corporate,Accessories,Belkin F8E887 USB Wired Ergonomic Keyboard,95.968,1.25,Medium profit,6,low
+CA-2018-146934,22-05-2018,ArtFerguson,Consumer,Accessories,SanDisk Cruzer 32 GB USB Flash Drive,95.1,32,Medium profit,5,low
+CA-2016-143385,31-08-2016,ShirleyJackson,Consumer,Accessories,KeyTronic KT400U2 - Keyboard - Black,92.52,20,Medium profit,5,low
+CA-2019-120761,04-09-2019,AimeeBixby,Consumer,Accessories,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 25/Pack",91.96,43,Medium profit,4,low
+CA-2018-140977,16-06-2018,JamesLanier,Home Office,Machines,Penpower WorldCard Pro Card Scanner,91.475,-2,Low Profit,3,low
+CA-2019-143259,30-12-2019,PatrickO'Donnell,Consumer,Phones,Gear Head AU3700S Headset,90.93,3,Medium profit,4,low
+CA-2017-164084,07-09-2017,AndyGerbode,Corporate,Accessories,KeyTronic E03601U1 - Keyboard - Beige,90,18,Medium profit,5,low
+CA-2019-141103,30-07-2019,JayFein,Consumer,Phones,invisibleSHIELD by ZAGG Smudge-Free Screen Protector,89.95,48,Medium profit,7,low
+CA-2017-145821,01-05-2017,JenniferBraxton,Corporate,Phones,OtterBox Defender Series Case - iPhone 5c,88.752,12.5,Medium profit,6,low
+CA-2019-102771,31-03-2019,DennyOrdway,Consumer,Phones,Spigen Samsung Galaxy S5 Case Wallet,84.95,26,Medium profit,5,low
+CA-2017-114300,13-10-2017,ArtFoster,Consumer,Phones,I Need's 3d Hello Kitty Hybrid Silicone Case Cover for HTC One X 4g with 3d Hello Kitty Stylus Pen Green/pink,83.72,28,Medium profit,4,low
+CA-2018-114972,03-11-2018,PhillipFlathmann,Consumer,Accessories,Kensington K72356US Mouse-in-a-Box USB Desktop Mouse,82.95,35,Medium profit,3,low
+CA-2016-114510,14-03-2016,JasonFortune-,Consumer,Accessories,Imation 30456 USB Flash Drive 8GB,82.8,8,Medium profit,5,low
+CA-2019-104388,05-07-2019,DamalaKotsonis,Corporate,Phones,Anker 36W 4-Port USB Wall Charger Travel Power Adapter for iPhone 5s 5c 5,79.96,28,Medium profit,2,low
+US-2019-142188,11-09-2019,JenniferFerguson,Consumer,Phones,iOttie XL Car Mount,79.96,-22.5,Low Profit,0,low
+CA-2019-113908,03-06-2019,KatherineNockton,Corporate,Machines,Hewlett-Packard 300S Scientific Calculator,78.66,46,Medium profit,6,low
+CA-2017-106187,23-06-2017,RandyFerguson,Corporate,Accessories,Dell Slim USB Multimedia Keyboard,75,24,Medium profit,6,low
+CA-2019-104913,18-11-2019,DaveKipp,Consumer,Phones,"Belkin SportFit Armband For iPhone 5s/5c, Fuchsia",74.95,49,Medium profit,4,low
+CA-2019-119004,23-11-2019,JanetMartin,Consumer,Accessories,Memorex Mini Travel Drive 8 GB USB 2.0 Flash Drive,74.112,23.75,Medium profit,5,low
+CA-2017-101868,09-06-2017,MaxJones,Consumer,Accessories,Logitech Keyboard K120,72.6,-11.25,Low Profit,7,low
+US-2017-159513,02-04-2017,JohnDryer,Consumer,Machines,"Vtech AT&T CL2940 Corded Speakerphone, Black",71.976,33.75,Medium profit,7,low
+CA-2019-136623,11-07-2019,TomStivers,Corporate,Phones,Belkin iPhone and iPad Lightning Cable,71.952,7.5,Medium profit,5,low
+CA-2016-122336,13-04-2016,JonathanDoherty,Corporate,Phones,"Square Credit Card Reader, 4 1/2"" x 4 1/2"" x 1"", White",71.928,11.66666667,Medium profit,4,low
+US-2019-158505,21-07-2019,SarahFoster,Consumer,Phones,PayAnywhere Card Reader,71.928,8.75,Medium profit,0,low
+CA-2019-140949,17-03-2019,DennyBlanton,Consumer,Accessories,Kingston Digital DataTraveler 16GB USB 2.0,71.6,19,Medium profit,5,low
+CA-2018-164938,11-02-2018,PhillipBreyer,Corporate,Phones,Mediabridge Sport Armband iPhone 5s,69.93,1,Medium profit,2,low
+CA-2019-159352,12-03-2019,KenBlack,Corporate,Phones,PowerGen Dual USB Car Charger,69.93,46,Medium profit,5,low
+CA-2019-153080,22-05-2019,EricHoffmann,Consumer,Accessories,"Maxell 74 Minute CDR, 10/Pack",68.46,37,Medium profit,3,low
+CA-2018-103730,12-06-2018,StevenCartwright,Consumer,Phones,KLD Oscar II Style Snap-on Ultra Thin Side Flip Synthetic Leather Cover Case for HTC One HTC M7,68.04,29,Medium profit,3,low
+CA-2018-134110,17-11-2018,BarryGonzalez,Consumer,Phones,Apple EarPods with Remote and Mic,67.176,10,Medium profit,1,low
+CA-2016-102869,09-09-2016,LoganCurrie,Consumer,Accessories,Rosewill 107 Normal Keys USB Wired Standard Keyboard,64.704,-7.5,Low Profit,5,low
+CA-2018-129686,27-11-2018,GregGuthrie,Corporate,Accessories,Memorex Micro Travel Drive 8 GB,62.4,31.25,Medium profit,2,low
+CA-2019-139822,15-09-2019,Deanpercer,Home Office,Accessories,Micro Innovations Wireless Classic Keyboard with Mouse,59.98,18,Medium profit,6,low
+CA-2018-108196,25-11-2018,CindyStewart,Consumer,Accessories,NETGEAR RangeMax WNR1000 Wireless Router,59.976,20,Medium profit,7,low
+CA-2017-102582,15-09-2017,NatalieWebber,Consumer,Phones,Anker Astro Mini 3000mAh Ultra-Compact Portable Charger,59.97,0,Low Profit,4,low
+US-2016-119081,12-09-2016,TomAshbrook,Home Office,Accessories,SanDisk Cruzer 16 GB USB Flash Drive,57.4,19,Medium profit,7,low
+US-2019-112347,02-12-2019,BillStewart,Corporate,Phones,Macally Suction Cup Mount,57.36,-25,Low Profit,4,low
+CA-2017-104115,12-06-2017,JonathanHowell,Consumer,Phones,Speck Products Candyshell Flip Case,55.984,7.5,Medium profit,4,low
+CA-2016-131947,17-09-2016,JosephAirdo,Consumer,Accessories,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 3/Pack",55.92,30,Medium profit,5,low
+CA-2017-112375,21-12-2017,RogerDemir,Consumer,Accessories,Memorex Micro Travel Drive 4 GB,50.88,28.75,Medium profit,6,low
+CA-2019-114370,14-03-2019,BradNorvell,Corporate,Phones,Seidio BD2-HK3IPH5-BK DILEX Case and Holster Combo for Apple iPhone 5/5s - Black,49.616,10,Medium profit,3,low
+CA-2019-140802,21-04-2019,KatherineNockton,Corporate,Accessories,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,47.976,17.5,Medium profit,2,low
+CA-2016-111150,31-12-2016,RobWilliams,Corporate,Accessories,Sabrent 4-Port USB 2.0 Hub,47.53,34,Medium profit,4,low
+CA-2019-151183,14-10-2019,BerenikeKampe,Consumer,Accessories,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 10/Pack",46.36,33,Medium profit,5,low
+CA-2016-128237,25-03-2016,ChristinaAnderson,Consumer,Accessories,Imation Swivel Flash Drive USB flash drive - 8 GB,45.48,35,Medium profit,5,low
+US-2018-148901,14-05-2018,MichaelKennedy,Corporate,Phones,"LF Elite 3D Dazzle Designer Hard Case Cover, Lf Stylus Pen and Wiper For Apple Iphone 5c Mini Lite",43.6,10,Medium profit,5,low
+CA-2018-103982,03-03-2018,AlexAvila,Consumer,Accessories,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 1/Pack",41.72,13.75,Medium profit,5,low
+CA-2016-101602,15-12-2016,MickCrebagga,Consumer,Phones,ARKON Windshield Dashboard Air Vent Car Mount Holder,40.68,-22.5,Low Profit,3,low
+CA-2017-161718,04-12-2017,SeanO'Donnell,Consumer,Phones,Square Credit Card Reader,39.96,26,Medium profit,6,low
+CA-2019-112865,18-05-2019,BrosinaHoffman,Consumer,Accessories,KeyTronic KT800P2 - Keyboard - Black,36.048,-2.5,Low Profit,4,low
+CA-2019-126067,28-08-2019,KristinaNunn,Home Office,Phones,Anker 24W Portable Micro USB Car Charger,35.168,32.5,Medium profit,6,low
+CA-2018-155138,08-09-2018,JillMatthias,Consumer,Accessories,Memorex Froggy Flash Drive 4 GB,35.168,23.75,Medium profit,4,low
+CA-2018-166674,01-04-2018,RaymondBuch,Consumer,Phones,Belkin Grip Candy Sheer Case / Cover for iPhone 5 and 5S,35.12,26,Medium profit,2,low
+US-2016-140452,06-12-2016,BerenikeKampe,Consumer,Phones,Shocksock Galaxy S4 Armband,35.04,-20,Low Profit,4,low
+CA-2019-156958,05-12-2019,PatrickBzostek,Home Office,Phones,Cyber Acoustics AC-202b Speech Recognition Stereo Headset,31.176,-22.5,Low Profit,1,low
+CA-2018-140018,21-11-2018,ChlorisKastensmidt,Consumer,Machines,Texas Instrument TI-15 Fraction Calculator,30.345,-80,Low Profit,5,low
+CA-2018-139381,18-04-2018,RoyFranzösisch,Consumer,Phones,"SKILCRAFT Telephone Shoulder Rest, 2"" x 6.5"" x 2.5"", Black",29.56,27,Medium profit,4,low
+CA-2017-105613,18-10-2017,KristinaNunn,Home Office,Accessories,"Verbatim Slim CD and DVD Storage Cases, 50/Pack",27.696,12.5,Medium profit,4,low
+CA-2019-151855,27-05-2019,BartWatters,Corporate,Accessories,Sony 8GB Class 10 Micro SDHC R40 Memory Card,27.192,1.25,Medium profit,7,low
+US-2017-165449,22-11-2017,AnnePryor,Home Office,Accessories,SanDisk Cruzer 8 GB USB Flash Drive,27.168,-5,Low Profit,4,low
+US-2017-167220,12-12-2017,JoniBlumstein,Consumer,Accessories,AmazonBasics 3-Button USB Wired Mouse,22.368,28.75,Medium profit,4,low
+CA-2018-128727,29-08-2018,MegO'Connel,Home Office,Phones,Samsung Replacement EH64AVFWE Premium Headset,22,25,Medium profit,6,low
+CA-2018-155446,16-12-2018,TanjaNorvell,Home Office,Accessories,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,21.21,21,Medium profit,7,low
+CA-2017-103716,30-04-2017,KenBlack,Corporate,Phones,Cush Cases Heavy Duty Rugged Cover Case for Samsung Galaxy S5 - Purple,19.8,8.75,Medium profit,6,low
+CA-2019-117394,04-09-2019,MichaelMoore,Consumer,Accessories,Kingston Digital DataTraveler 8GB USB 2.0,19.04,-7.5,Low Profit,6,low
+CA-2017-155124,15-03-2017,KarenSeio,Corporate,Phones,"SmartStand Mobile Device Holder, Assorted Colors",16.776,10,Medium profit,6,low
+CA-2019-159457,19-10-2019,RickDuston,Consumer,Phones,QVS USB Car Charger 2-Port 2.1Amp for iPod/iPhone/iPad/iPad 2/iPad 3,16.68,31.25,Medium profit,7,low
+CA-2018-124681,18-07-2018,SusanVittorini,Consumer,Accessories,SanDisk Cruzer 4 GB USB Flash Drive,15.576,21.25,Medium profit,5,low
+US-2018-158708,26-06-2018,AlejandroBallentine,Home Office,Accessories,Memorex Mini Travel Drive 4 GB USB 2.0 Flash Drive,13.616,26.25,Medium profit,3,low
+CA-2016-133809,18-11-2016,MaryBethSkach,Consumer,Phones,PNY Rapid USB Car Charger - Black,9.588,-21.66666667,Low Profit,5,low
+CA-2019-138779,14-01-2019,RobBeeghly,Consumer,Phones,Sannysis Cute Owl Design Soft Skin Case Cover for Samsung Galaxy S4,7.92,8.75,Medium profit,1,low
+CA-2017-155145,27-12-2017,KeanNguyen,Corporate,Accessories,Maxell 4.7GB DVD-R 5/Pack,7.92,44,Medium profit,2,low
+CA-2019-113572,07-11-2019,FrankPreis,Consumer,Accessories,Maxell CD-R Discs,7.88,32,Medium profit,4,low
+CA-2019-120404,20-11-2019,KatharineHarms,Corporate,Accessories,Maxell 4.7GB DVD+R 5/Pack,2.97,45,Medium profit,4,low
