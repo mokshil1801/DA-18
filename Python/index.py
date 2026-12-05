@@ -1,4 +1,4 @@
-task -1
+#task -1
 
 name = "Mokshil Gupta"
 age = 20
@@ -12,7 +12,7 @@ print("City:", city)
 print("Qualification:", qualification)
 print("Experience:", experience)
 
-task - 2
+#task - 2
 
 basic_salary = 50000
 allowances = 10000
@@ -21,7 +21,7 @@ bonus = 5000
 total_salary = basic_salary + allowances + bonus
 print("Total Salary:", total_salary)
 
-task - 4
+#task - 4
 
 
 sales = 10000
@@ -31,7 +31,7 @@ profit_percentage = (profit / cost_price) * 100
 print("Profit Percentage:", profit_percentage, "%")
 print("Profit:", profit)
 
-task - 7
+#task - 7
 
 price = int(input("Enter the price of the product: "))
 discount = int(input("Enter the discount percentage: "))
@@ -39,14 +39,14 @@ discount_amount = (price * discount) / 100
 final_price = price - discount_amount
 print("Final Price after discount:", final_price)
 
-task - 8
+#task - 8
 
 emp_name = input("Enter employee name: ")
 monthly_salary = float(input("Enter monthly salary: "))
 annual_salary = monthly_salary*12
 print("Annual Salary:", annual_salary)
 
-Lecture Activity — Real Business Problem
+#Lecture Activity — Real Business Problem
 
 quantity = 150
 selling_price = 45000
@@ -60,7 +60,7 @@ print("Total Revenue:", total_revenue)
 print("Total Cost:", total_cost)
 print("Total Profit:", total_profit)
 
-Homework - Problem 3 
+#Homework - Problem 3 
 
 january_sales = ₹50,000
 february_sales = ₹65,000
